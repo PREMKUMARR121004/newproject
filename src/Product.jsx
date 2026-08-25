@@ -6,15 +6,19 @@ function Product() {
 
   const [product, setProduct] = useState(null);
 
-  useEffect(() => {
-    fetch(`http://localhost:3000/products/${id}`)
-      .then((response) => response.json())
-      .then((data) => {
-        console.log(data);
-        setProduct(data);
-      })
-      .catch((error) => console.log(error));
-  }, [id]);
+ useEffect(() => {
+  fetch("/data/Users.json")
+    .then((response) => response.json())
+    .then((data) => {
+      const product = data.products.find(
+        (product) => product.id === Number(id)
+      );
+
+      console.log(product);
+      setProduct(product);
+    })
+    .catch((error) => console.log(error));
+}, [id]);
 
   if (product === null) {
     return <p className="p-6">Loading...</p>;

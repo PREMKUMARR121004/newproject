@@ -11,9 +11,9 @@ function Featured() {
   const { cart, setCart } = useContext(CartContext);
 
   useEffect(() => {
-    fetch('http://localhost:3000/products')
+       fetch("/data/Users.json")
       .then(data => data.json())
-      .then(data => setProducts(data))
+      .then(data => setProducts(data.products))
       .catch(err => console.log(err));
   }, []);
 
@@ -79,6 +79,7 @@ function Featured() {
           <option value="All">All Categories</option>
           <option value="Fashion">Fashion</option>
           <option value="Accessories">Accessories</option>
+          <option value="Electronics">Electronics</option>
         </select>
 
         <select

@@ -29,7 +29,7 @@ function Hero() {
 
           <img
             className="w-72 sm:w-80 md:w-105 max-w-full object-contain"
-            src="./src/assets/ChatGPT Image Aug 16, 2026, 06_11_59 PM.png"
+            src="/images/ChatGPT Image Aug 16, 2026, 06_11_59 PM.png"
             alt="Products"
           />
 
