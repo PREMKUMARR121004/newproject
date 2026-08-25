@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+li{
+    cursor: pointer;
+    
+}
+.headset{
+    display: flex;
+    width: 400px;
+    margin-left: 400px;
+}
+p{
+    text-align: center;
+}
+button{
+    border-radius: 50px;
+}
+.search{
+    
+    border: solid;
+    border-radius: 10px;
+    
+}
+.name{
+    text-align: center;
+    padding-left: 32px;
+}
+.shop{
+    color: black;
+}

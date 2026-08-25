@@ -1,0 +1,109 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Travel Backpack",
+      "price": 49.99,
+      "catagory": "Accessories",
+      "image": "/images/bag.png"
+    },
+    {
+      "id": 2,
+      "name": "White Sneakers",
+      "price": 59.99,
+      "catagory": "Fashion",
+      "image": "/images/Shoe.png"
+    },
+    {
+      "id": 3,
+      "name": "Analog Watch",
+      "price": 29.99,
+      "catagory": "Fashion",
+      "image": "/images/watch.png"
+    },
+    {
+      "id": 4,
+      "name": "Sunglasses",
+      "price": 19.99,
+      "catagory": "Fashion",
+      "image": "/images/sunglass.png"
+    },
+    {
+      "id": 5,
+      "name": "Water Bottle",
+      "price": 14.99,
+      "catagory": "Accessories",
+      "image": "/images//waterbottle.png"
+    },
+    {
+      "id": 6,
+      "name": "Leather Wallet",
+      "price": 24.99,
+      "catagory": "Accessories",
+      "image": "/images/baseball-cap.png"
+    },
+    {
+      "id": 7,
+      "name": "Denim Jacket",
+      "price": 69.99,
+      "catagory": "Fashion",
+      "image": "/images/leather-wallet.png"
+    },
+    {
+      "id": 8,
+      "name": "Baseball Cap",
+      "price": 17.99,
+      "catagory": "Fashion",
+      "image": "/images/bag.png"
+    },
+    {
+      "id": 9,
+      "name": "Bluetooth Headphones",
+      "price": 79.99,
+      "catagory": "Electronics",
+      "image": "/images/denim-jacket.png"
+    },
+    {
+      "id": 10,
+      "name": "Wireless Mouse",
+      "price": 34.99,
+      "catagory": "Electronics",
+      "image": "/images/wireless-mouse.png"
+    },
+    {
+      "id": 11,
+      "name": "Smartphone Stand",
+      "price": 12.99,
+      "catagory": "Accessories",
+      "image": "/images/smartphone-stand.png"
+    },
+    {
+      "id": 12,
+      "name": "Portable Speaker",
+      "price": 44.99,
+      "catagory": "Electronics",
+      "image": "/images/canvas-shoes.png"
+    },
+    {
+      "id": 13,
+      "name": "Fitness Band",
+      "price": 39.99,
+      "catagory": "Electronics",
+      "image": "/images/portable-speaker.png"
+    },
+    {
+      "id": 14,
+      "name": "Canvas Shoes",
+      "price": 42.99,
+      "catagory": "Fashion",
+      "image": "/images/fitness-band.png"
+    },
+    {
+      "id": 15,
+      "name": "Travel Pouch",
+      "price": 18.99,
+      "catagory": "Accessories",
+      "image": "/images/travel-pouch.png"
+    }
+  ]
+}
